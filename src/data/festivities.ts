@@ -44,3 +44,20 @@ export const festivityAssets = {
     }
   }
 } as const;
+
+/**
+ * Hero sazonal da homepage (Réveillon 2026).
+ * Ativo enquanto `enabled` for true e a data atual for anterior a `until`.
+ * Depois de `until`, a homepage volta sozinha ao slideshow normal (revalidação horária em page.tsx).
+ */
+export const homeSeasonalHero = {
+  enabled: true,
+  until: "2027-01-01T00:00:00Z",
+  primaryHref: "/festividades/reveillon",
+  desktop: { src: "/images/hero/reveillon-2026-home-desktop.webp", width: 2400, height: 1200 },
+  mobile: { src: "/images/hero/reveillon-2026-home-mobile.webp", width: 1200, height: 2200 }
+} as const;
+
+export function isHomeSeasonalHeroActive(now: Date = new Date()): boolean {
+  return homeSeasonalHero.enabled && now.getTime() < Date.parse(homeSeasonalHero.until);
+}

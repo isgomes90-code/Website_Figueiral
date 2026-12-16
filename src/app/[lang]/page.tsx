@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Hero } from "@/components/sections/Hero";
+import { SeasonalHero } from "@/components/sections/SeasonalHero";
+import { isHomeSeasonalHeroActive } from "@/data/festivities";
 import { AtmosphereMoment } from "@/components/sections/AtmosphereMoment";
 import { ImageFeature } from "@/components/sections/ImageFeature";
 import { Reviews } from "@/components/sections/Reviews";
@@ -20,6 +22,9 @@ import {
 } from "@/lib/sectionTitle";
 import { imageToneEditorial } from "@/lib/imageTone";
 import { pageMetadata } from "@/lib/seo";
+
+/** Revalida de hora a hora para o hero sazonal terminar sozinho após `homeSeasonalHero.until`. */
+export const revalidate = 3600;
 
 /** Altura fixa da imagem em todos os cards — bases do bloco alinham na grelha. */
 const HIGHLIGHT_IMAGE_BLOCK = "relative h-[11.5rem] shrink-0 overflow-hidden sm:h-[12rem] lg:h-[12rem]";
@@ -45,7 +50,11 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
 
   return (
     <>
-      <Hero hero={dictionary.hero} lang={locale} slideAlts={dictionary.seo.images.heroSlides} />
+      {isHomeSeasonalHeroActive() ? (
+        <SeasonalHero copy={dictionary.seasonalHero} lang={locale} />
+      ) : (
+        <Hero hero={dictionary.hero} lang={locale} slideAlts={dictionary.seo.images.heroSlides} />
+      )}
       <section className="editorial-paper relative py-[3.25rem] sm:py-[4.5rem] lg:py-[5rem]">
         <div className="section-shell relative z-10">
           <SectionIntro
