@@ -222,7 +222,7 @@
     "secondaryCta": "Descobrir o menu",
     "imageAlt": "Luz quente sobre a sala do Restaurante Figueiral",
     "invitation": {
-      "imageAlt": "Mesas postas com copos e candeeiros de luz quente no Restaurante Figueiral",
+      "imageAlt": "Brinde com champagne no Réveillon do Figueiral",
       "when": "31 de dezembro · 19h00",
       "price": "190 € / pessoa",
       "reserve": "Reservar mesa"
@@ -733,11 +733,12 @@
       },
       "close": {
         "title": "Lugares limitados",
-        "body": "As reservas são confirmadas por ordem de chegada."
+        "body": "A reserva é confirmada após pagamento de sinal de 50%."
       },
       "imageAlt": "Menu de Réveillon 2026 no Restaurante Figueiral",
-      "mailtoSubject": "Réveillon 2026 — pedido de informação",
-      "mailtoBody": "Olá,\n\nGostaria de receber informação sobre o Réveillon.\n\nNome:\nNúmero de pessoas (adultos/crianças):\nTelefone:\n\nObrigado."
+      "requestInfo": "Pedido de reserva",
+      "mailtoSubject": "Réveillon 2026 — pedido de reserva",
+      "mailtoBody": "Olá,\n\nGostaria de fazer um pedido de reserva para o Réveillon.\n\nNome:\nNúmero de pessoas:\nTelefone:\n\nObrigado."
     }
   }
 }

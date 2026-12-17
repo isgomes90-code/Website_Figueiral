@@ -222,7 +222,7 @@
     "secondaryCta": "Discover the menu",
     "imageAlt": "Warm light across the dining room at Restaurante Figueiral",
     "invitation": {
-      "imageAlt": "Set tables with wine glasses and warm lamps at Restaurante Figueiral",
+      "imageAlt": "Champagne toast on New Year's Eve at Figueiral",
       "when": "31 December · 7:00 pm",
       "price": "€190 / person",
       "reserve": "Reserve a table"
@@ -733,11 +733,12 @@
       },
       "close": {
         "title": "Limited places",
-        "body": "Bookings are confirmed in order of arrival."
+        "body": "Your booking is confirmed after a 50% deposit."
       },
       "imageAlt": "New Year's Eve 2026 menu at Restaurante Figueiral",
-      "mailtoSubject": "New Year's Eve 2026 — information request",
-      "mailtoBody": "Hello,\n\nI would like to receive information about New Year's Eve.\n\nName:\nNumber of guests (adults/children):\nPhone:\n\nThank you."
+      "requestInfo": "Reservation request",
+      "mailtoSubject": "New Year's Eve 2026 — reservation request",
+      "mailtoBody": "Hello,\n\nI would like to request a reservation for New Year's Eve.\n\nName:\nNumber of guests:\nPhone:\n\nThank you."
     }
   }
 }

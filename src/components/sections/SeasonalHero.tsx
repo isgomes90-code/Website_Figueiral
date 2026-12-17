@@ -89,15 +89,17 @@ export function SeasonalHero({ copy, lang }: { copy: Dictionary["seasonalHero"];
             className="group block w-full border border-cream/80 bg-cream text-charcoal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cream lg:w-[38%]"
           >
             <div className="p-[0.4rem] sm:p-[0.45rem]">
-              <Image
-                src={invitation.src}
-                alt={copy.invitation.imageAlt}
-                width={invitation.width}
-                height={invitation.height}
-                sizes="(min-width: 1280px) 38vw, (min-width: 1024px) 36vw, 100vw"
-                quality={82}
-                className="aspect-[4/5] h-auto w-full object-cover object-[50%_64%] transition duration-700 ease-out group-hover:brightness-[1.04]"
-              />
+              <div className="relative aspect-[4/5] overflow-hidden">
+                <Image
+                  src={invitation.src}
+                  alt={copy.invitation.imageAlt}
+                  fill
+                  priority
+                  sizes="(min-width: 1280px) 38vw, (min-width: 1024px) 36vw, 100vw"
+                  quality={82}
+                  className="object-cover object-[50%_50%]"
+                />
+              </div>
             </div>
             <div className="px-5 pb-5 pt-3 sm:px-6 sm:pb-6 sm:pt-3.5">
               <p className="text-[0.68rem] font-medium uppercase tracking-[0.28em] text-walnut">{copy.invitation.when}</p>

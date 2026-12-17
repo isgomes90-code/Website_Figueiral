@@ -57,7 +57,7 @@ export const homeSeasonalHero = {
   menuHref: "/festividades/reveillon",
   desktop: { src: "/images/hero/reveillon-2026-home-desktop.webp", width: 2400, height: 1200 },
   mobile: { src: "/images/hero/reveillon-2026-home-mobile.webp", width: 1200, height: 2200 },
-  invitation: { src: "/images/hero/reveillon-2026-invitation.webp", width: 1200, height: 1500 }
+  invitation: { src: "/images/reveillon/champagne-hero.jpg", width: 2336, height: 1760 }
 } as const;
 
 export function isHomeSeasonalHeroActive(now: Date = new Date()): boolean {

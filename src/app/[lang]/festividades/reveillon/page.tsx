@@ -34,7 +34,10 @@ export default async function ReveillonFestivityPage({ params }: { params: Promi
     <FestiveEventPage
       menu="reveillon"
       copy={dictionary.festivities.reveillon}
-      actions={dictionary.festivities.actions}
+      actions={{
+        viewPdf: dictionary.festivities.actions.viewPdf,
+        requestInfo: dictionary.festivities.reveillon.requestInfo
+      }}
       imageSrc={assets.image}
       pdfHref={assets.pdf}
     />
