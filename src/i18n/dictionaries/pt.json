@@ -215,12 +215,18 @@
     ]
   },
   "seasonalHero": {
-    "eyebrow": "Réveillon · 31 de dezembro",
+    "eyebrow": "Réveillon",
     "title": "Uma noite especial para celebrar.",
-    "subtitle": "Jantar com DJ a partir das 19h, bebidas incluídas e champagne à meia-\u2060noite. 190 € por pessoa — lugares limitados.",
-    "primaryCta": "Descobrir o Réveillon",
-    "secondaryCta": "Reservar Mesa",
-    "imageAlt": "Luzes douradas desfocadas e serpentinas — Réveillon no Restaurante Figueiral"
+    "subtitle": "Jantar com DJ, bebidas incluídas e champagne à meia-\u2060noite.",
+    "primaryCta": "Reservar Réveillon",
+    "secondaryCta": "Descobrir o menu",
+    "imageAlt": "Luz quente sobre a sala do Restaurante Figueiral",
+    "invitation": {
+      "imageAlt": "Mesas postas com copos e candeeiros de luz quente no Restaurante Figueiral",
+      "when": "31 de dezembro · 19h00",
+      "price": "190 € / pessoa",
+      "reserve": "Reservar mesa"
+    }
   },
   "home": {
     "intro": {

@@ -215,12 +215,18 @@
     ]
   },
   "seasonalHero": {
-    "eyebrow": "New Year's Eve · 31 December",
+    "eyebrow": "New Year's Eve",
     "title": "A special evening to celebrate.",
-    "subtitle": "Dinner with a DJ from 7 pm, drinks included and champagne at midnight. €190 per person — limited places.",
-    "primaryCta": "Discover New Year's Eve",
-    "secondaryCta": "Reserve Table",
-    "imageAlt": "Soft golden lights and streamers — New Year's Eve at Restaurante Figueiral"
+    "subtitle": "Dinner with a DJ, drinks included and champagne at midnight.",
+    "primaryCta": "Reserve New Year's Eve",
+    "secondaryCta": "Discover the menu",
+    "imageAlt": "Warm light across the dining room at Restaurante Figueiral",
+    "invitation": {
+      "imageAlt": "Set tables with wine glasses and warm lamps at Restaurante Figueiral",
+      "when": "31 December · 7:00 pm",
+      "price": "€190 / person",
+      "reserve": "Reserve a table"
+    }
   },
   "home": {
     "intro": {
