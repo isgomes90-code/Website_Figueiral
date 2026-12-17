@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { getGoogleConsentBootstrapScript } from "@/lib/consent";
 import { siteConfig } from "@/lib/site";
@@ -12,22 +12,30 @@ export const metadata: Metadata = {
   }
 };
 
-const display = Cormorant_Garamond({
-  subsets: ["latin"],
+/**
+ * Ficheiros latinos oficiais servidos pelo Google Fonts (v21 / v23), com OFL no mesmo diretório.
+ * Um WOFF2 variável por família, declarado nos pesos que o site já usava, para o build não voltar a pedir o CSS do Google.
+ */
+const display = localFont({
+  src: [
+    { path: "../fonts/cormorant-garamond/cormorant-garamond-latin.woff2", weight: "600", style: "normal" },
+    { path: "../fonts/cormorant-garamond/cormorant-garamond-latin.woff2", weight: "700", style: "normal" }
+  ],
   variable: "--font-display",
-  weight: ["600", "700"],
   display: "swap",
   preload: false,
-  adjustFontFallback: true
+  adjustFontFallback: "Times New Roman"
 });
 
-const sans = Manrope({
-  subsets: ["latin"],
+const sans = localFont({
+  src: [
+    { path: "../fonts/manrope/manrope-latin.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/manrope/manrope-latin.woff2", weight: "600", style: "normal" }
+  ],
   variable: "--font-sans",
-  weight: ["400", "600"],
   display: "swap",
   preload: true,
-  adjustFontFallback: true
+  adjustFontFallback: "Arial"
 });
 
 export default function RootLayout({ children }: { children: ReactNode }) {
